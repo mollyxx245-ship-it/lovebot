@@ -13,7 +13,7 @@ if "RENDER" in os.environ:
 
 # ===== ТВОИ ДАННЫЕ =====
 TOKEN = "9134073830:AAGwxz-319xCIKdMub91Z9elrOP3RU3T6eI"
-HER_CHAT_ID = 9259646482
+HER_CHAT_ID = 5246612715
 # ========================
 
 bot = Bot(token=TOKEN)
